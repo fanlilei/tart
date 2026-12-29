@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="9O5FIEvCtRVzoBYfQn6x">
-    <mxGraphModel dx="739" dy="678" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1694" dy="1002" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -54,6 +54,18 @@
         </mxCell>
         <mxCell id="g7celjMAwuj5kCz83eWW-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="RGMII" vertex="1">
           <mxGeometry height="30" width="60" x="230" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="g7celjMAwuj5kCz83eWW-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Serial prot" vertex="1">
+          <mxGeometry height="50" width="68" x="92" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="g7celjMAwuj5kCz83eWW-14" edge="1" parent="1" source="g7celjMAwuj5kCz83eWW-13" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="450" as="sourcePoint" />
+            <mxPoint x="320" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g7celjMAwuj5kCz83eWW-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Out of band&amp;nbsp;&lt;div&gt;频外管理&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="480" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
