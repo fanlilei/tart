@@ -1,16 +1,16 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="9O5FIEvCtRVzoBYfQn6x">
-    <mxGraphModel dx="816" dy="678" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="739" dy="678" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="7YNxsI1P8Ci5cmVvZRXJ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="BMC" vertex="1">
           <mxGeometry height="180" width="160" x="321" y="201" as="geometry" />
         </mxCell>
-        <mxCell id="g7celjMAwuj5kCz83eWW-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+        <mxCell id="g7celjMAwuj5kCz83eWW-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Share NIC" vertex="1">
           <mxGeometry height="60" width="120" x="91" y="216" as="geometry" />
         </mxCell>
-        <mxCell id="g7celjMAwuj5kCz83eWW-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+        <mxCell id="g7celjMAwuj5kCz83eWW-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Dedicated NIC" vertex="1">
           <mxGeometry height="60" width="120" x="91" y="306" as="geometry" />
         </mxCell>
         <mxCell id="g7celjMAwuj5kCz83eWW-3" edge="1" parent="1" source="g7celjMAwuj5kCz83eWW-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="7YNxsI1P8Ci5cmVvZRXJ-1" value="">
@@ -42,6 +42,18 @@
             <mxPoint x="480" y="160" as="sourcePoint" />
             <mxPoint x="530" y="110" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="g7celjMAwuj5kCz83eWW-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="I2C BUS" vertex="1">
+          <mxGeometry height="30" width="60" x="491" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="g7celjMAwuj5kCz83eWW-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="LPC BUS" vertex="1">
+          <mxGeometry height="30" width="60" x="491" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="g7celjMAwuj5kCz83eWW-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="NC-SI" vertex="1">
+          <mxGeometry height="30" width="60" x="230" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="g7celjMAwuj5kCz83eWW-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="RGMII" vertex="1">
+          <mxGeometry height="30" width="60" x="230" y="340" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
